@@ -1,0 +1,2 @@
+# servidor
+host mine server
